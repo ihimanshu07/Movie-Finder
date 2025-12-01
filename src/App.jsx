@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Search from "./component/search.jsx";
-import MovieCard from "./component/moviecard.jsx";
+import MovieCard from "./component/MovieCard.jsx";
 import { updateSearchcount, getTrendingMovies } from "./appwrite.js";
 
 const API_BASE_URL = "https://api.themoviedb.org/3";
